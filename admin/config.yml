@@ -1,0 +1,28 @@
+
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "pages"
+    label: "ページ"
+    files:
+      - file: "index.html"
+        label: "トップページ"
+        name: "home"
+        fields:
+          - { label: "サイトタイトル", name: "site_title", widget: "string" }
+          - { label: "サイト説明文", name: "site_description", widget: "string" }
+          - { label: "リラックスヨガ説明", name: "relax_yoga_description", widget: "text" }
+          - { label: "イシュタヨガ説明", name: "ishta_yoga_description", widget: "text" }
+          - { label: "月会員料金", name: "monthly_member_price", widget: "string" }
+          - { label: "都度会員料金", name: "dropin_price", widget: "string" }
+          - { label: "初回体験", name: "first_trial", widget: "string" }
+          - { label: "スケジュール1", name: "schedule1", widget: "string" }
+          - { label: "スケジュール2", name: "schedule2", widget: "string" }
+          - { label: "インストラクター名", name: "instructor_name", widget: "string" }
+          - { label: "インストラクターメッセージ", name: "instructor_message", widget: "text" }
+          - { label: "住所", name: "address", widget: "string" }
